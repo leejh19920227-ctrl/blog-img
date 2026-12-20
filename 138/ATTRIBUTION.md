@@ -1,0 +1,8 @@
+# OD-POST-138 image credits
+
+- 01-bdc3b7cd249eb37f.jpg: 2026년 4월 해운대 블루라인파크 — VN.NguyenDucDuy; [source](https://commons.wikimedia.org/wiki/File:Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized/re-encoded, metadata removed. 표지 문구 디자인.
+- 02-be64607dd7e8150b.jpg: 해안선을 나란히 지나는 해변열차와 스카이캡슐 · 2021년 자료사진 — 한국관광공사; [source](https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&oc=&recommendIdx=38086); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); resized/re-encoded, metadata removed.
+- 03-b136c4fd3e6781d3.jpg: 해안을 따라 달리는 노란 해변열차 · 2021년 자료사진 — 한국관광공사; [source](https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&oc=&recommendIdx=38086); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); resized/re-encoded, metadata removed.
+- 04-405f3beface787ba.jpg: 달맞이터널과 해안산책로 · 2021년 자료사진 — 한국관광공사; [source](https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&oc=&recommendIdx=38086); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); resized/re-encoded, metadata removed.
+- 05-3d230608911d6b6d.jpg: 스카이캡슐 탑승 공간 · 2021년 자료사진 — 한국관광공사; [source](https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&oc=&recommendIdx=38086); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); resized/re-encoded, metadata removed.
+- 06-aa4c93c7b06d68d2.jpg: 블루라인파크 터널형 산책 공간 · 2021년 자료사진 — 한국관광공사; [source](https://www.kogl.or.kr/recommend/recommendDivView.do?division=img&oc=&recommendIdx=38086); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); resized/re-encoded, metadata removed.
