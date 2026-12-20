@@ -1,0 +1,8 @@
+# 광안리 드론쇼 · 사진 출처
+
+- 01 광안대교 야경 (과거 자료사진) · lumoplank · [원본](https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_and_Gwangalli_Beach_-_Gwangalli2721.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · 네이비 처리·제목 조판
+- 02 광안리 해변의 야경 (2011년) · Carey Ciuro · [원본](https://commons.wikimedia.org/wiki/File:Busan_Gwangalli_Night.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · 비율 유지, 게시 용량 최적화, 메타데이터 제거
+- 03 겨울의 광안리 해변과 광안대교 (2020년) · Kht0466 · [원본](https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_bridge.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 비율 유지, 게시 용량 최적화, 메타데이터 제거 · 동일 라이선스
+- 04 광안리 백사장과 광안대교를 함께 바라본 모습 (2022년 여름) · Masterhatch · [원본](https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 비율 유지, 게시 용량 최적화, 메타데이터 제거 · 동일 라이선스
+- 05 도시철도 2호선 금련산역 승강장 (2018년 자료사진) · LERK · [원본](https://commons.wikimedia.org/wiki/File:Busan-subway-210-Geumnyeonsan-station-platform-20180402-172448.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · 비율 유지, 게시 용량 최적화, 메타데이터 제거 · 동일 라이선스
+- 06 마린시티 방면에서 바라본 광안대교 야경 (2022년) · Jeena Paradies · [원본](https://commons.wikimedia.org/wiki/File:Gwangan_Bridge_seen_Marine_City_at_Night_01.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · 비율 유지, 게시 용량 최적화, 메타데이터 제거
