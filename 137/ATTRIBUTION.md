@@ -7,3 +7,5 @@
 - 05-a7a078582ab84125.jpg: 명동대성당 내부 자료사진 — Eun Bin Ko; [source](https://commons.wikimedia.org/wiki/File:Myeong-dong_Cathedral.png); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and re-encoded; metadata removed. JPEG 변환.
 - 06-7d79e659f772ded5.jpg: 명동대성당 외관 자료사진 — Tristan Surtel; [source](https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_front.jpg); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and re-encoded; metadata removed.
 - 07-21f5ce1022dee3b6.jpg: 2017년 1월 명동성당 설경 — 서울관광재단; [source](https://archive.visitseoul.net/ko/contents/ARP007fz1); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); resized and re-encoded; metadata removed.
+
+- 01-f52eec1f0131011a.jpg: 2021년 12월 명동성당 성탄 야경 — 서울관광재단; [source](https://archive.visitseoul.net/ko/contents/ARP0067a1); [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do); source photograph proportion preserved, composed into 16:9 with a navy gradient, brand badge and typography; resized/re-encoded, metadata removed.
